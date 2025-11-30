@@ -1,0 +1,6 @@
+# Library Management System
+# Python 3.6+ required
+
+# Web UI dependencies
+streamlit>=1.28.0
+
